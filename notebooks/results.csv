@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-Score,AUC-ROC,Train time (s)
+LightGBM,0.7788,0.7732,0.777,0.7751,0.8595,0.73
+XGBoost,0.7782,0.7725,0.7765,0.7745,0.8592,3.41
+Random Forest,0.7733,0.77,0.7669,0.7685,0.8558,7.34
+Logistic Regression,0.7669,0.7698,0.7488,0.7591,0.8485,19.81
+Decision Tree,0.7734,0.7629,0.7807,0.7717,0.848,0.53

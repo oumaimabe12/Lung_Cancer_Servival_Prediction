@@ -1,0 +1,54 @@
+Feature,Mean |SHAP value|
+Stage_Group_Stage IV,1.0080660671956856
+Chemotherapy_Group_Yes,0.5315428583519589
+Tumor_Size_Clean,0.5117007927646958
+Histology recode - broad groupings_8140-8389: adenomas and adenocarcinomas,0.36114528064949103
+Age_Group_80+,0.1951869162480158
+Radiation_Group_None/Unknown,0.19373416051678752
+Stage_Group_Stage III,0.17727893723888452
+Sex_Male,0.16299493139923132
+Histology recode - broad groupings_8550-8559: acinar cell neoplasms,0.1425319386560125
+Stage_Group_Unknown,0.10812002024610558
+Marital status at diagnosis_Married (including common law),0.10376692470689425
+"Histology recode - broad groupings_8010-8049: epithelial neoplasms, NOS",0.09642409586844465
+Age_Group_60-79,0.07691542865038528
+Histology recode - broad groupings_8050-8089: squamous cell neoplasms,0.0743199427639191
+Grade_Group_Unknown,0.062047741168753806
+Grade_Group_Grade 3,0.06060219752240737
+"Race recode (W, B, AI, API)_Asian or Pacific Islander",0.051411872763369275
+Age_Group_40-59,0.04295766921154118
+Radiation_Group_Other,0.03272811914491117
+Marital status at diagnosis_Widowed,0.02809915645527832
+Grade_Group_Grade 2,0.022543563923942005
+Stage_Group_Stage II,0.021869287380867037
+Age_Group_20-39,0.017988512912830528
+"Histology recode - broad groupings_8440-8499: cystic, mucinous and serous neoplasms",0.011475967096361004
+Marital status at diagnosis_Unknown,0.008604625447852687
+Grade_Group_Grade 4,0.007495071739932641
+"Race recode (W, B, AI, API)_Unknown",0.007339221058811525
+Histology recode - broad groupings_8560-8579: complex epithelial neoplasms,0.006315543534533189
+"Race recode (W, B, AI, API)_Black",0.005539674196024263
+"Race recode (W, B, AI, API)_White",0.0049262036535206236
+Marital status at diagnosis_Single (never married),0.004437704844510993
+Marital status at diagnosis_Separated,0.003008957936605262
+Marital status at diagnosis_Unmarried or Domestic Partner,0.0019366404750611871
+Histology recode - broad groupings_8430-8439: mucoepidermoid neoplasms,0.0013785417195212584
+Histology recode - broad groupings_8810-8839: fibromatous neoplasms,0.0008055194848395394
+Histology recode - broad groupings_9040-9049: synovial-like neoplasms,0.0004244017522610633
+Histology recode - broad groupings_8890-8929: myomatous neoplasms,0.000394629959217742
+Histology recode - broad groupings_8930-8999: complex mixed and stromal neoplasms,0.0002180201751518616
+"Histology recode - broad groupings_8800-8809: soft tissue tumors and sarcomas, NOS",0.0001475875869104182
+Histology recode - broad groupings_9120-9169: blood vessel tumors,5.3746106952033015e-05
+Histology recode - broad groupings_8720-8799: nevi and melanomas,0.0
+Histology recode - broad groupings_8120-8139: transitional cell papillomas and carcinomas,0.0
+Histology recode - broad groupings_8680-8719: paragangliomas and glumus tumors,0.0
+Histology recode - broad groupings_8580-8589: thymic epithelial neoplasms,0.0
+Histology recode - broad groupings_8500-8549: ductal and lobular neoplasms,0.0
+Histology recode - broad groupings_9100-9109: trophoblastic neoplasms,0.0
+Histology recode - broad groupings_9060-9099: germ cell neoplasms,0.0
+Histology recode - broad groupings_8840-8849: myxomatous neoplasms,0.0
+Histology recode - broad groupings_8850-8889: lipomatous neoplasms,0.0
+Histology recode - broad groupings_9350-9379: miscellaneous tumors,0.0
+"Histology recode - broad groupings_9260-9269: miscellaneous bone tumors (C40._, C41._)",0.0
+Histology recode - broad groupings_9180-9249: osseous and chondromatous neoplasms,0.0
+Histology recode - broad groupings_9540-9579: nerve sheath tumors,0.0
